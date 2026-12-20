@@ -1,0 +1,35 @@
+# Eclipse出力、検証専用DB、WAR
+/build/
+# 接続情報と初期管理者SQL
+/sql/local-admin.sql
+/config/context.xml
+/config/local/
+
+
+# 認証情報、端末固有設定、ビルド成果物を同期対象から除外する
+.env*
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+.settings/
+.metadata/
+config/local/
+context.xml
+context.xml.*
+server.xml
+server.xml.*
+tomcat-users.xml
+.classpath
+.tomcatplugin
+.pydevproject
+local.properties
+build/
+bin/
+target/
+work/
+tmp/
+*.class
+*.war
+*.log
